@@ -20,6 +20,26 @@ body {
 
 }
 
+#navbar {
+	display: flex;
+	justify-content: center;
+	gap: 25px;
+	padding: 12px;
+	margin-bottom: var(--padding);
+	border: 2px solid var(--border);
+	background: var(--panel);
+}
+
+#navbar a {
+	color: var(--accent);
+	text-decoration: none;
+}
+
+#navbar a:hover {
+	color: var(--text);
+	text-decoration: underline;
+}
+
 p, li, h1, h2, h3, a, footer {
 	color: var(--text);
 }
@@ -69,6 +89,23 @@ header {
 
 main {
 	margin: 0;
+}
+
+#homepage-banner {
+	width: auto;
+	box-sizing: border-box;
+	display: flex;
+	justify-content: center;	
+	align-items: center;	
+	border: 4px solid var(--border);
+	
+}
+
+#homepage-banner, img {
+	padding: 0;
+	width: 100%;
+	display: flex;
+	justify-content: center;
 }
 
 footer {
